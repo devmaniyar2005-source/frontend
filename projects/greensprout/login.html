@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style type="text/tailwindcss">
+    @theme {
+      --color-brand: #15803d;
+      --color-brand-dark: #166534;
+      --color-mint: #ecfdf5;
+      --color-paper: #fafcf7;
+      --color-ink: #14291e;
+      --color-muted: #5c7165;
+      --font-display: "Manrope", sans-serif;
+      --font-sans: "DM Sans", sans-serif;
+    }
+  </style>
+  <title>Login | GreenSprout Seed Shop</title>
+</head>
+<body onload="mainFunction()">
+  <div id="loader"></div>
+  <main id="main" class="flex flex-col min-h-screen">
+    <header class="relative z-20 border-b border-black/5 bg-white/80 backdrop-blur-md">
+    <nav class="section-wrap flex h-[82px] items-center justify-between" aria-label="Main navigation">
+      <a href="index.html" class="flex items-center gap-2.5">
+        <span class="flex size-10 items-center justify-center rounded-[14px] bg-brand text-xl text-white shadow-md shadow-brand/20">&#127793;</span>
+        <span class="font-display text-[1.45rem] font-extrabold tracking-tight text-ink">greensprout<span class="text-amber-500">.</span></span>
+      </a>
+
+      <div class="hidden items-center gap-8 text-sm font-semibold text-ink/75 md:flex">
+        <a class="transition hover:text-brand " href="index.html#catalog">Seed Catalog</a>
+        <a class="transition hover:text-brand" href="index.html#why-us">Why Organic</a>
+        <a class="transition hover:text-brand" href="index.html#guide">Growing Guide</a>
+        <a class="transition hover:text-brand " href="contact.html">Contact</a>
+      </div>
+
+      <div class="hidden items-center gap-3 md:flex">
+        
+        <a href="login.html" class="rounded-full px-4 py-2.5 text-sm font-bold text-ink transition hover:bg-black/5">Log in</a>
+        <a href="register.html" class="rounded-full bg-brand px-5 py-3 text-sm font-bold text-white shadow-lg shadow-brand/20 transition hover:-translate-y-0.5 hover:bg-brand-dark">Join Free &#8599;</a>
+      </div>
+
+      <button id="menu-toggle" type="button" class="flex size-11 items-center justify-center rounded-full border border-black/10 text-ink md:hidden" aria-label="Open menu" aria-expanded="false">
+        &#9776;
+      </button>
+    </nav>
+    <div id="mobile-menu" class="section-wrap hidden pb-5 md:hidden">
+      <div class="grid gap-1 rounded-3xl border border-black/5 bg-white p-3 shadow-xl">
+        <a class="rounded-2xl px-4 py-3 font-semibold hover:bg-mint" href="index.html#catalog">Seed Catalog</a>
+        <a class="rounded-2xl px-4 py-3 font-semibold hover:bg-mint" href="index.html#why-us">Why Organic</a>
+        <a class="rounded-2xl px-4 py-3 font-semibold hover:bg-mint" href="index.html#guide">Growing Guide</a>
+        <a class="rounded-2xl px-4 py-3 font-semibold hover:bg-mint" href="contact.html">Contact</a>
+        <a class="rounded-2xl px-4 py-3 font-semibold hover:bg-mint" href="login.html">Log in</a>
+        <a class="mt-1 rounded-full bg-brand px-4 py-3 text-center font-bold text-white" href="register.html">Join Free &#8599;</a>
+      </div>
+    </div>
+  </header>
+
+    <section class="section-wrap flex flex-1 items-center justify-center py-14">
+      <div class="soft-card w-full max-w-md p-8 sm:p-10">
+        <p class="eyebrow">Member Access</p>
+        <h1 class="mt-2 font-display text-3xl font-extrabold text-ink">Welcome back</h1>
+        <p class="mt-2 text-sm text-muted">Sign in to view your seed orders and seasonal reminders.</p>
+        <form id="loginForm" class="mt-7 space-y-4">
+          <div>
+            <label for="loginEmail" class="mb-1.5 block text-sm font-bold text-ink">Email address</label>
+            <input type="email" id="loginEmail" placeholder="demo@greensprout.com" required class="w-full rounded-2xl border border-black/10 bg-paper px-4 py-3 text-sm outline-none focus:border-brand focus:bg-white" />
+          </div>
+          <div>
+            <label for="loginPassword" class="mb-1.5 block text-sm font-bold text-ink">Password</label>
+            <input type="password" id="loginPassword" placeholder="Enter your password" required class="w-full rounded-2xl border border-black/10 bg-paper px-4 py-3 text-sm outline-none focus:border-brand focus:bg-white" />
+          </div>
+          <p id="loginError" class="hidden rounded-xl bg-red-50 px-3.5 py-2.5 text-xs font-semibold text-red-600"></p>
+          <button type="submit" class="w-full rounded-full bg-brand py-3.5 text-sm font-extrabold text-white shadow-lg shadow-brand/20 transition hover:bg-brand-dark">Log in &#8599;</button>
+        </form>
+        <p class="mt-6 text-center text-sm text-muted">New gardener? <a href="register.html" class="font-bold text-brand hover:underline">Create an account</a></p>
+      </div>
+    </section>
+
+    <footer class="border-t border-black/5 bg-white py-10 mt-auto">
+    <div class="section-wrap flex flex-col items-center justify-between gap-4 sm:flex-row">
+      <a href="index.html" class="flex items-center gap-2 font-display text-lg font-extrabold text-ink">
+        <span class="flex size-8 items-center justify-center rounded-xl bg-brand text-sm text-white">&#127793;</span>
+        greensprout<span class="text-amber-500">.</span>
+      </a>
+      <p class="text-sm text-muted">&copy; 2026 GreenSprout Organic Seed Shop. Fresh seeds, brighter gardens.</p>
+      <div class="flex gap-5 text-sm font-semibold text-ink/70">
+        <a href="index.html#catalog" class="hover:text-brand">Seeds</a>
+        <a href="contact.html" class="hover:text-brand">Support</a>
+        <a href="login.html" class="hover:text-brand">Account</a>
+      </div>
+    </div>
+  </footer>
+  </main>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
