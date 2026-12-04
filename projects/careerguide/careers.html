@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Careers | CareerGuide Center</title>
+  <meta name="description" content="CareerGuide — Smart Career Guidance, Course Counseling, Entrance Exams & Career Planning Center">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Page Loader -->
+  <div id="loader" role="status" aria-live="polite">
+    <div class="loader-box">
+      <img src="images/loader.gif" alt="Loading CareerGuide Center" class="loader-gif">
+      <p class="loader-text">Loading <span>CareerGuide</span> Center...</p>
+      <div class="loader-bar">
+        <div class="loader-bar-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="main-content">
+    <!-- Top Info Strip (Desktop) -->
+    <div class="topbar">
+      <div class="wrap topbar-inner">
+        <div class="topbar-left">
+          <span>&#127891; India's Student Career &amp; Course Guidance Center</span>
+          <span class="sep">|</span>
+          <span>&#128222; Helpline: +91 98765 43210</span>
+        </div>
+        <div class="topbar-right">
+          <a href="index.html#aptitude-quiz">&#10024; Free Career Finder Quiz</a>
+          <span class="sep">|</span>
+          <a href="index.html#exams">&#128197; 2026–27 Exam Calendar</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Professional Navbar -->
+    <header class="site-header">
+      <div class="wrap nav-bar">
+        <a class="brand" href="index.html" aria-label="CareerGuide Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3L2 8l10 5 10-5-10-5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M6 10.5V16c0 1.8 2.7 3 6 3s6-1.2 6-3v-5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Career<b>Guide</b></strong>
+            <small>Career Center</small>
+          </span>
+        </a>
+
+        <button id="burger" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="careers.html" class="active">Careers</a></li>
+            <li><a href="courses.html">Course Offers</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+          <div class="nav-actions">
+            <a href="account.html" class="nav-account">
+              <span class="user-dot" aria-hidden="true">&#128100;</span>
+              <span id="nav-user-label">Account</span>
+            </a>
+            <a href="counseling.html" class="nav-cta">Book Counseling &rarr;</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page">
+        <div class="wrap">
+          <span class="pill-badge">Career Path Explorer</span>
+          <h1>Explore 10+ High-Growth Careers</h1>
+          <p>Search by keyword or filter by field to compare skills, typical starting salaries, and next steps.</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="wrap">
+          <div class="tools">
+            <input id="search" type="search" placeholder="Search careers (e.g. Developer, Doctor, CA)..." aria-label="Search careers">
+            <select id="cat" aria-label="Filter by field">
+              <option value="all">All Fields</option>
+              <option value="tech">Technology</option>
+              <option value="health">Healthcare</option>
+              <option value="biz">Business</option>
+              <option value="creative">Creative</option>
+              <option value="gov">Government</option>
+            </select>
+          </div>
+
+          <div class="grid grid-3">
+            <article class="card item" data-c="tech">
+              <div class="card-top">
+                <span class="tag">Technology</span>
+                <span class="demand high">High Demand</span>
+              </div>
+              <h3>Software Developer</h3>
+              <p>Build web, mobile, and cloud applications using modern languages and system design.</p>
+              <div class="meta-row">
+                <span><strong>Avg. Entry:</strong> &#8377;4–9 LPA</span>
+                <span><strong>Skills:</strong> JS, Python, SQL</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="save-btn" data-save="Career: Software Developer">&#9734; Save</button>
+                <a class="card-link" href="counseling.html?field=Technology">Get Guidance &rarr;</a>
+              </div>
+            </article>
+
+            <article class="card item" data-c="tech">
+              <div class="card-top">
+                <span class="tag">Technology</span>
+                <span class="demand high">High Demand</span>
+              </div>
+              <h3>Data Scientist</h3>
+              <p>Turn large datasets into actionable business decisions using statistics, Python, and ML.</p>
+              <div class="meta-row">
+                <span><strong>Avg. Entry:</strong> &#8377;6–12 LPA</span>
+                <span><strong>Skills:</strong> Python, ML, BI</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="save-btn" data-save="Career: Data Scientist">&#9734; Save</button>
+                <a class="card-link" href="counseling.html?field=Technology">Get Guidance &rarr;</a>
+              </div>
+            </article>
+
+            <article class="card item" data-c="tech">
+              <div class="card-top">
+                <span class="tag">Technology</span>
+                <span class="demand high">Growing Fast</span>
+              </div>
+              <h3>Cyber Security Analyst</h3>
+              <p>Protect enterprise systems, cloud servers, and networks from cyber attacks and breaches.</p>
+              <div class="meta-row">
+                <span><strong>Avg. Entry:</strong> &#8377;5–10 LPA</span>
+                <span><strong>Skills:</strong> Networks, Linux</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="save-btn" data-save="Career: Cyber Security Analyst">&#9734; Save</button>
+                <a class="card-link" href="counseling.html?field=Technology">Get Guidance &rarr;</a>
+              </div>
+            </article>
+
+            <article class="card item" data-c="health">
+              <div class="card-top">
+                <span class="tag">Healthcare</span>
+                <span class="demand steady">Evergreen</span>
+              </div>
+              <h3>Doctor (MBBS)</h3>
+              <p>Diagnose and treat patients across hospitals or private practice. Requires NEET UG.</p>
+              <div class="meta-row">
+                <span><strong>Avg. Entry:</strong> &#8377;6–12 LPA</span>
+                <span><strong>Path:</strong> NEET + 5.5 Yrs</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="save-btn" data-save="Career: Doctor (MBBS)">&#9734; Save</button>
+                <a class="card-link" href="counseling.html?field=Healthcare">Get Guidance &rarr;</a>
+              </div>
+            </article>
+
+            <article class="card item" data-c="health">
+              <div class="card-top">
+                <span class="tag">Healthcare</span>
+                <span class="demand steady">Steady Demand</span>
+              </div>
+              <h3>Physiotherapist</h3>
+              <p>Help patients restore physical mobility and recover safely after sports injuries or surgery.</p>
+              <div class="meta-row">
+                <span><strong>Avg. Entry:</strong> &#8377;3.5–7 LPA</span>
+                <span><strong>Path:</strong> BPT (4.5 Yrs)</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="save-btn" data-save="Career: Physiotherapist">&#9734; Save</button>
+                <a class="card-link" href="counseling.html?field=Healthcare">Get Guidance &rarr;</a>
+              </div>
+            </article>
+
+            <article class="card item" data-c="biz">
+              <div class="card-top">
+                <span class="tag">Business</span>
+                <span class="demand high">High Value</span>
+              </div>
+              <h3>Chartered Accountant</h3>
+              <p>Manage statutory audits, corporate taxation, and financial advisory via ICAI exams.</p>
+              <div class="meta-row">
+                <span><strong>Avg. Entry:</strong> &#8377;8–14 LPA</span>
+                <span><strong>Path:</strong> ICAI 3 Levels</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="save-btn" data-save="Career: Chartered Accountant">&#9734; Save</button>
+                <a class="card-link" href="counseling.html?field=Business">Get Guidance &rarr;</a>
+              </div>
+            </article>
+
+            <article class="card item" data-c="biz">
+              <div class="card-top">
+                <span class="tag">Business</span>
+                <span class="demand high">Growing Fast</span>
+              </div>
+              <h3>Marketing Manager</h3>
+              <p>Plan digital campaigns, brand strategy, SEO, and growth analytics for modern companies.</p>
+              <div class="meta-row">
+                <span><strong>Avg. Entry:</strong> &#8377;4.5–9 LPA</span>
+                <span><strong>Path:</strong> BBA / MBA</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="save-btn" data-save="Career: Marketing Manager">&#9734; Save</button>
+                <a class="card-link" href="counseling.html?field=Business">Get Guidance &rarr;</a>
+              </div>
+            </article>
+
+            <article class="card item" data-c="creative">
+              <div class="card-top">
+                <span class="tag">Creative</span>
+                <span class="demand high">High Demand</span>
+              </div>
+              <h3>UX / Product Designer</h3>
+              <p>Research user behavior and craft clean, intuitive interfaces for web and mobile apps.</p>
+              <div class="meta-row">
+                <span><strong>Avg. Entry:</strong> &#8377;5–10 LPA</span>
+                <span><strong>Skills:</strong> Figma, Research</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="save-btn" data-save="Career: UX / Product Designer">&#9734; Save</button>
+                <a class="card-link" href="counseling.html?field=Creative">Get Guidance &rarr;</a>
+              </div>
+            </article>
+
+            <article class="card item" data-c="creative">
+              <div class="card-top">
+                <span class="tag">Creative</span>
+                <span class="demand steady">Dynamic</span>
+              </div>
+              <h3>Journalist &amp; Content Strategist</h3>
+              <p>Investigate and report stories across digital publications, video channels, and broadcast media.</p>
+              <div class="meta-row">
+                <span><strong>Avg. Entry:</strong> &#8377;3.5–7 LPA</span>
+                <span><strong>Path:</strong> BA / BJMC</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="save-btn" data-save="Career: Journalist">&#9734; Save</button>
+                <a class="card-link" href="counseling.html?field=Creative">Get Guidance &rarr;</a>
+              </div>
+            </article>
+
+            <article class="card item" data-c="gov">
+              <div class="card-top">
+                <span class="tag">Government</span>
+                <span class="demand steady">Prestigious</span>
+              </div>
+              <h3>IAS / Civil Services</h3>
+              <p>Lead public administration, district governance, and policy implementation via UPSC CSE.</p>
+              <div class="meta-row">
+                <span><strong>Pay Level:</strong> 7th CPC Level 10+</span>
+                <span><strong>Path:</strong> Graduate + UPSC</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="save-btn" data-save="Career: IAS / Civil Services">&#9734; Save</button>
+                <a class="card-link" href="counseling.html?field=Government">Get Guidance &rarr;</a>
+              </div>
+            </article>
+          </div>
+
+          <p id="empty" class="lead empty-msg">No careers match your search. Try another keyword or select "All Fields".</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a class="brand footer-brand" href="index.html">
+              <span class="brand-mark" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3L2 8l10 5 10-5-10-5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M6 10.5V16c0 1.8 2.7 3 6 3s6-1.2 6-3v-5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span class="brand-text">
+                <strong>Career<b>Guide</b></strong>
+                <small>Career Center</small>
+              </span>
+            </a>
+            <p class="footer-desc">
+              Helping students after 10th, 12th, and graduation discover right-fit careers, compare courses, track entrance exams, and book unbiased counseling.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Explore Pages</h4>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="careers.html">Career Paths</a></li>
+              <li><a href="courses.html">Course Offers</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Student Services</h4>
+            <ul class="footer-list">
+              <li><a href="counseling.html">Counseling for Courses</a></li>
+              <li><a href="index.html#aptitude-quiz">Career Finder Quiz</a></li>
+              <li><a href="index.html#exams">Entrance Exam Calendar</a></li>
+              <li><a href="account.html">Student Account</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Support &amp; Contact</h4>
+            <ul class="footer-list">
+              <li><a href="feedback.html">Share Feedback</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><span>help@careerguide.example</span></li>
+              <li><span>+91 98765 43210 (Mon–Sat)</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="yr">2026</span> CareerGuide Center. All rights reserved.</p>
+          <p>Built for students &bull; Unbiased guidance &bull; 100% responsive</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

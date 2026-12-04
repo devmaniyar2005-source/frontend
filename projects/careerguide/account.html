@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Student Account | CareerGuide Center</title>
+  <meta name="description" content="CareerGuide — Smart Career Guidance, Course Counseling, Entrance Exams & Career Planning Center">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Page Loader -->
+  <div id="loader" role="status" aria-live="polite">
+    <div class="loader-box">
+      <img src="images/loader.gif" alt="Loading CareerGuide Center" class="loader-gif">
+      <p class="loader-text">Loading <span>CareerGuide</span> Center...</p>
+      <div class="loader-bar">
+        <div class="loader-bar-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="main-content">
+    <!-- Top Info Strip (Desktop) -->
+    <div class="topbar">
+      <div class="wrap topbar-inner">
+        <div class="topbar-left">
+          <span>&#127891; India's Student Career &amp; Course Guidance Center</span>
+          <span class="sep">|</span>
+          <span>&#128222; Helpline: +91 98765 43210</span>
+        </div>
+        <div class="topbar-right">
+          <a href="index.html#aptitude-quiz">&#10024; Free Career Finder Quiz</a>
+          <span class="sep">|</span>
+          <a href="index.html#exams">&#128197; 2026–27 Exam Calendar</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Professional Navbar -->
+    <header class="site-header">
+      <div class="wrap nav-bar">
+        <a class="brand" href="index.html" aria-label="CareerGuide Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3L2 8l10 5 10-5-10-5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M6 10.5V16c0 1.8 2.7 3 6 3s6-1.2 6-3v-5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Career<b>Guide</b></strong>
+            <small>Career Center</small>
+          </span>
+        </a>
+
+        <button id="burger" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="courses.html">Course Offers</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+          <div class="nav-actions">
+            <a href="account.html" class="nav-account active">
+              <span class="user-dot" aria-hidden="true">&#128100;</span>
+              <span id="nav-user-label">Account</span>
+            </a>
+            <a href="counseling.html" class="nav-cta">Book Counseling &rarr;</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page">
+        <div class="wrap">
+          <span class="pill-badge">Student Portal</span>
+          <h1>Your CareerGuide Account</h1>
+          <p>Log in or register to view your saved careers, courses, and booked counseling sessions.</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="wrap">
+          <div id="auth" class="auth-shell">
+            <div class="tabs" role="tablist">
+              <button type="button" class="on" data-t="login" role="tab" aria-selected="true">Log In</button>
+              <button type="button" data-t="register" role="tab" aria-selected="false">Register</button>
+            </div>
+
+            <form data-form="login" data-ok="Logged in! Opening your student dashboard..." novalidate>
+              <div class="f">
+                <label for="lemail">Email Address</label>
+                <input id="lemail" type="email" placeholder="name@example.com" required data-v="email">
+                <span class="msg"></span>
+              </div>
+
+              <div class="f">
+                <label for="lpass">Password</label>
+                <input id="lpass" type="password" placeholder="Enter your password" required>
+                <span class="msg"></span>
+              </div>
+
+              <button class="btn" type="submit">Log In</button>
+              <div class="ok" role="status"></div>
+            </form>
+
+            <form data-form="register" data-ok="Account created! Switch to Log In to enter your portal." novalidate style="display: none;">
+              <div class="f">
+                <label for="rname">Full Name</label>
+                <input id="rname" type="text" placeholder="Enter your full name" required data-v="name">
+                <span class="msg"></span>
+              </div>
+
+              <div class="f">
+                <label for="remail">Email Address</label>
+                <input id="remail" type="email" placeholder="name@example.com" required data-v="email">
+                <span class="msg"></span>
+              </div>
+
+              <div class="f">
+                <label for="rpass">Password</label>
+                <input id="rpass" type="password" placeholder="6+ chars with a letter and number" required data-v="pass">
+                <span class="msg"></span>
+              </div>
+
+              <div class="f">
+                <label for="rpass2">Confirm Password</label>
+                <input id="rpass2" type="password" placeholder="Re-enter your password" required data-v="match" data-m="rpass">
+                <span class="msg"></span>
+              </div>
+
+              <button class="btn" type="submit">Create Account</button>
+              <div class="ok" role="status"></div>
+            </form>
+          </div>
+
+          <div id="dash" style="display: none;">
+            <div class="dash-banner card">
+              <div>
+                <span class="eyebrow">Student Dashboard</span>
+                <h2>Welcome back, <span id="uname"></span>!</h2>
+                <p class="lead" style="margin-bottom: 0;">Track your saved career options and upcoming counseling bookings below.</p>
+              </div>
+              <div class="dash-actions">
+                <a class="btn" href="counseling.html">Book Counseling</a>
+                <button class="btn sun" id="logout" type="button">Log Out</button>
+              </div>
+            </div>
+
+            <div class="grid dash-grid">
+              <div class="card">
+                <h3>&#9733; Your Saved Careers &amp; Courses</h3>
+                <ul id="saved-list" class="dash-list"></ul>
+              </div>
+              <div class="card">
+                <h3>&#128197; Your Counseling Bookings</h3>
+                <ul id="booking-list" class="dash-list"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a class="brand footer-brand" href="index.html">
+              <span class="brand-mark" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3L2 8l10 5 10-5-10-5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M6 10.5V16c0 1.8 2.7 3 6 3s6-1.2 6-3v-5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span class="brand-text">
+                <strong>Career<b>Guide</b></strong>
+                <small>Career Center</small>
+              </span>
+            </a>
+            <p class="footer-desc">
+              Helping students after 10th, 12th, and graduation discover right-fit careers, compare courses, track entrance exams, and book unbiased counseling.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Explore Pages</h4>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="careers.html">Career Paths</a></li>
+              <li><a href="courses.html">Course Offers</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Student Services</h4>
+            <ul class="footer-list">
+              <li><a href="counseling.html">Counseling for Courses</a></li>
+              <li><a href="index.html#aptitude-quiz">Career Finder Quiz</a></li>
+              <li><a href="index.html#exams">Entrance Exam Calendar</a></li>
+              <li><a href="account.html">Student Account</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Support &amp; Contact</h4>
+            <ul class="footer-list">
+              <li><a href="feedback.html">Share Feedback</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><span>help@careerguide.example</span></li>
+              <li><span>+91 98765 43210 (Mon–Sat)</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="yr">2026</span> CareerGuide Center. All rights reserved.</p>
+          <p>Built for students &bull; Unbiased guidance &bull; 100% responsive</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
