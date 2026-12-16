@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Society Notice Board</title>
+    <script src="board.js" defer></script>
+</head>
+<body>
+    <!-- Task 1: Do not type the society name here; board.js sets it -->
+    <h1 id="boardTitle">Notice Board</h1>
+    <p id="boardDate"></p>
+
+    <!-- Task 4: Total notice counter -->
+    <p><span id="noticeCount"></span></p>
+
+    <!-- Task 1 & 2: List with 3 initial notices (one marked urgent) -->
+    <ul id="noticeList">
+        <li>Monthly maintenance due by 15th Nov</li>
+        <li class="urgent">Water supply off tomorrow from 10 AM to 2 PM</li>
+        <li>Annual society meeting on Saturday at 6 PM</li>
+    </ul>
+
+    <!-- Task 3: Input holding the fourth notice to be added on load -->
+    <input id="newNotice" type="text" value="Lift maintenance on Sunday 9 AM">
+</body>
+</html>

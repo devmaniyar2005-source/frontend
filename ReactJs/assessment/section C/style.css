@@ -1,0 +1,348 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    min-height: 100vh;
+    padding: 24px 16px;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+header h1 {
+    color: #38bdf8;
+    font-size: 1.75rem;
+    margin-bottom: 6px;
+}
+
+header p {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    margin-bottom: 18px;
+}
+
+/* Restaurant Selector */
+.restaurant-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding-top: 16px;
+    border-top: 1px solid #334155;
+}
+
+.restaurant-bar label {
+    font-weight: 600;
+    color: #cbd5e1;
+    font-size: 0.95rem;
+}
+
+#restaurant-select {
+    background-color: #0f172a;
+    color: #f8fafc;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    min-width: 240px;
+    cursor: pointer;
+}
+
+#restaurant-loading {
+    color: #38bdf8;
+    font-size: 0.9rem;
+}
+
+#restaurant-error {
+    display: none;
+    color: #fca5a5;
+    background-color: #450a0a;
+    border: 1px solid #ef4444;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+/* Controls / Tabs */
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.tab-btn {
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+    background-color: #1e293b;
+    color: #e2e8f0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s, transform 0.1s;
+}
+
+.tab-btn:hover {
+    border-color: #38bdf8;
+}
+
+.tab-btn.active {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border-color: #38bdf8;
+}
+
+.tab-btn.danger {
+    margin-left: auto;
+    border-color: #ef4444;
+    color: #fca5a5;
+}
+
+.tab-btn.danger:hover {
+    background-color: #ef4444;
+    color: #ffffff;
+}
+
+.badge-count {
+    display: inline-block;
+    background-color: #0f172a;
+    color: #38bdf8;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    margin-left: 6px;
+}
+
+.tab-btn.active .badge-count {
+    background-color: #0f172a;
+    color: #ffffff;
+}
+
+/* Sections */
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+
+.section-title {
+    font-size: 1.35rem;
+    margin-bottom: 16px;
+    color: #f8fafc;
+}
+
+/* Menu Grid */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.dish-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.dish-card:hover {
+    border-color: #38bdf8;
+    transform: translateY(-2px);
+}
+
+.dish-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+}
+
+.category-tag {
+    background-color: #0f172a;
+    color: #94a3b8;
+    padding: 4px 10px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-weight: 600;
+}
+
+.diet-tag {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 600;
+}
+
+.diet-tag.veg {
+    background-color: #064e3b;
+    color: #6ee7b7;
+}
+
+.diet-tag.non-veg {
+    background-color: #450a0a;
+    color: #fca5a5;
+}
+
+.dish-name {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-top: 4px;
+}
+
+.dish-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid #334155;
+}
+
+.dish-price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #38bdf8;
+}
+
+.add-btn {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.add-btn:hover {
+    background-color: #7dd3fc;
+}
+
+/* Cart Section */
+.cart-box {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 20px;
+}
+
+.cart-empty {
+    text-align: center;
+    color: #94a3b8;
+    padding: 32px 0;
+}
+
+.cart-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.cart-item {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 14px 16px;
+}
+
+.cart-item-info h3 {
+    font-size: 1rem;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.cart-item-info span {
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+
+.cart-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.qty-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 6px;
+    border: 1px solid #475569;
+    background-color: #1e293b;
+    color: #ffffff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.qty-btn:hover {
+    border-color: #38bdf8;
+}
+
+.qty-value {
+    min-width: 24px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.item-subtotal {
+    min-width: 75px;
+    text-align: right;
+    font-weight: 700;
+    color: #38bdf8;
+}
+
+.cart-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #334155;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.cart-summary .total-amount {
+    color: #10b981;
+}
+
+#status-msg {
+    margin-bottom: 16px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background-color: #064e3b;
+    border: 1px solid #10b981;
+    color: #a7f3d0;
+    font-size: 0.9rem;
+    display: none;
+}

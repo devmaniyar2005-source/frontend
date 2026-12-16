@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirana Price List - Session 9</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+            max-width: 900px;
+            margin: 32px auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 18px;
+        }
+
+        .panel {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 18px;
+        }
+
+        .panel h2 {
+            margin: 0 0 12px;
+            font-size: 1rem;
+            color: #cbd5e1;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+
+        input {
+            padding: 9px 12px;
+            border-radius: 8px;
+            border: 1px solid #475569;
+            background-color: #0f172a;
+            color: #f8fafc;
+            font-size: 0.95rem;
+        }
+
+        button {
+            padding: 9px 16px;
+            border: none;
+            border-radius: 8px;
+            background-color: #38bdf8;
+            color: #0f172a;
+            font-weight: 700;
+            font-size: 0.92rem;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #7dd3fc;
+        }
+
+        button.danger {
+            background-color: #ef4444;
+            color: #ffffff;
+        }
+
+        button.danger:hover {
+            background-color: #f87171;
+        }
+
+        button.warning {
+            background-color: #f59e0b;
+            color: #0f172a;
+        }
+
+        button.warning:hover {
+            background-color: #fbbf24;
+        }
+
+        #message {
+            min-height: 22px;
+            margin: 8px 0 16px;
+            color: #fbbf24;
+            font-weight: 600;
+        }
+
+        #priceList {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .card h3 {
+            margin: 0;
+            font-size: 1.1rem;
+            color: #ffffff;
+        }
+
+        .unit {
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+
+        .price {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #38bdf8;
+            margin-top: 4px;
+        }
+
+        .stock-info {
+            font-size: 0.85rem;
+            color: #cbd5e1;
+        }
+
+        .low-stock {
+            display: inline-block;
+            align-self: flex-start;
+            margin-top: 6px;
+            padding: 3px 9px;
+            border-radius: 999px;
+            background-color: #dc2626;
+            color: #ffffff;
+            font-size: 0.78rem;
+            font-weight: 700;
+        }
+
+        .empty-text {
+            color: #94a3b8;
+            font-size: 1rem;
+        }
+    </style>
+    <script src="prices.js" defer></script>
+</head>
+<body>
+    <h1>Kirana Price List</h1>
+
+    <!-- Quick Actions (Add, Remove Last, Reset Prices) -->
+    <div class="panel">
+        <h2>Quick Actions</h2>
+        <div class="row">
+            <button id="addItemBtn" type="button">Add Item</button>
+            <button id="removeLastBtn" class="danger" type="button">Remove Last</button>
+            <button id="resetPricesBtn" class="warning" type="button">Reset Prices</button>
+        </div>
+    </div>
+
+    <!-- Delete Item by Name -->
+    <div class="panel">
+        <h2>Delete Item by Name</h2>
+        <div class="row">
+            <input id="removeName" type="text" placeholder="Enter item name (e.g., Toor Dal)">
+            <button id="deleteItemBtn" class="danger" type="button">Delete Item</button>
+        </div>
+    </div>
+
+    <!-- Update Stock Form -->
+    <div class="panel">
+        <h2>Update Shelf Stock</h2>
+        <form id="updateStockForm" class="row">
+            <input id="stockItemName" type="text" placeholder="Item name (e.g., Sugar)" required>
+            <input id="newShelfQty" type="number" min="0" placeholder="New shelf qty" required>
+            <button type="submit">Update Stock</button>
+        </form>
+    </div>
+
+    <!-- Status / Error Message -->
+    <p id="message"></p>
+
+    <!-- Price List Cards -->
+    <div id="priceList"></div>
+</body>
+</html>
