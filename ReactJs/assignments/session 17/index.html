@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Fest RSVP List</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 32px 16px;
+      display: flex;
+      justify-content: center;
+    }
+    .container {
+      background: #ffffff;
+      width: 100%;
+      max-width: 620px;
+      padding: 24px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+    h2, h3 {
+      margin-top: 0;
+    }
+    form {
+      display: grid;
+      grid-template-columns: 2fr 1fr auto;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    input, select, button {
+      padding: 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+    input, select {
+      min-width: 0;
+    }
+    button {
+      cursor: pointer;
+      border: none;
+    }
+    .add-btn {
+      background-color: #2563eb;
+      color: #ffffff;
+      padding: 10px 16px;
+      white-space: nowrap;
+    }
+    .add-btn:hover {
+      background-color: #1d4ed8;
+    }
+    #counts {
+      padding: 10px 12px;
+      border-radius: 6px;
+      background-color: #eef4ff;
+      color: #1e3a8a;
+      font-weight: bold;
+      margin: 0 0 16px 0;
+    }
+    #guestList {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 24px 0;
+    }
+    #guestList li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 12px;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      background-color: #f8fafc;
+    }
+    .guest-info {
+      font-size: 0.95rem;
+      color: #0f172a;
+    }
+    .actions {
+      display: flex;
+      gap: 8px;
+    }
+    .status-btn {
+      padding: 6px 12px;
+      background-color: #fef3c7;
+      color: #92400e;
+      font-weight: bold;
+    }
+    .status-btn.going {
+      background-color: #dcfce7;
+      color: #166534;
+    }
+    .remove-btn {
+      padding: 6px 10px;
+      background-color: #fee2e2;
+      color: #b91c1c;
+      font-weight: bold;
+    }
+    .log-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .log-header h3 {
+      margin: 0;
+    }
+    .clear-btn {
+      padding: 6px 12px;
+      background-color: #e2e8f0;
+      color: #1e293b;
+      font-size: 0.85rem;
+    }
+    .clear-btn:hover {
+      background-color: #cbd5e1;
+    }
+    #eventLog {
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      background-color: #0f172a;
+      color: #e2e8f0;
+      font-family: monospace;
+      font-size: 0.88rem;
+      padding: 12px;
+      min-height: 80px;
+      max-height: 180px;
+      overflow-y: auto;
+    }
+    #eventLog div {
+      margin-bottom: 4px;
+    }
+    @media (max-width: 540px) {
+      form {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>College Fest RSVP List</h2>
+
+    <form id="rsvpForm">
+      <input type="text" id="guestName" placeholder="Guest name" required />
+      <select id="guestSeats" required>
+        <option value="1">1 seat</option>
+        <option value="2">2 seats</option>
+        <option value="3">3 seats</option>
+        <option value="4">4 seats</option>
+      </select>
+      <button type="submit" class="add-btn">Add Guest</button>
+    </form>
+
+    <p id="counts">Going: 0 | Maybe: 0</p>
+
+    <ul id="guestList"></ul>
+
+    <div class="log-header">
+      <h3>Event Trace Log</h3>
+      <button type="button" id="clearLogBtn" class="clear-btn">Clear log</button>
+    </div>
+    <div id="eventLog"></div>
+  </div>
+
+  <script src="rsvp.js"></script>
+</body>
+</html>

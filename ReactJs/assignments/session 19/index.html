@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resource Shelf</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Resource Shelf</h1>
+      <p>Save and organize your study links by subject.</p>
+    </header>
+
+    <form id="resourceForm">
+      <div class="field">
+        <label for="titleInput">Title</label>
+        <input type="text" id="titleInput" placeholder="e.g. MDN JavaScript Guide" required />
+      </div>
+
+      <div class="field">
+        <label for="urlInput">URL</label>
+        <input type="url" id="urlInput" placeholder="https://developer.mozilla.org" required />
+      </div>
+
+      <div class="field">
+        <label for="subjectSelect">Subject</label>
+        <select id="subjectSelect" required>
+          <option value="HTML & CSS">HTML & CSS</option>
+          <option value="JavaScript">JavaScript</option>
+          <option value="Database">Database</option>
+          <option value="Backend">Backend</option>
+          <option value="General">General</option>
+        </select>
+      </div>
+
+      <button type="submit" id="addBtn">Add</button>
+    </form>
+
+    <div id="shelf"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

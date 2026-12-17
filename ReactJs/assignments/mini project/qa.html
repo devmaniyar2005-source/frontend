@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resource Shelf — QA Tests</title>
+</head>
+<body>
+  <h2>Validation QA Runner (ES Modules)</h2>
+  <p>Open via <strong>Live Server</strong> and check the Browser Console (<strong>F12</strong>) to inspect the <code>console.table()</code> results.</p>
+
+  <script type="module">
+    import { validateForm } from "./validate.js";
+
+    const testCases = [
+      {
+        input: { title: "   ", url: "https://example.com/maths", subject: "Maths" },
+        expected: "Title must be between 3 and 60 characters"
+      },
+      {
+        input: { title: "JS", url: "https://example.com/js", subject: "JavaScript" },
+        expected: "Title must be between 3 and 60 characters"
+      },
+      {
+        input: { title: "A".repeat(61), url: "https://example.com/long", subject: "Maths" },
+        expected: "Title must be between 3 and 60 characters"
+      },
+      {
+        input: { title: "Algebra Notes", url: "https://example.com/maths", subject: "" },
+        expected: "Please choose a subject"
+      },
+      {
+        input: { title: "  SQL  ", url: "https://example.com/sql", subject: "Database" },
+        expected: ""
+      },
+      {
+        input: { title: "Algebra Notes", url: "https://example.com/maths", subject: "Maths" },
+        expected: ""
+      },
+      // Task 4: 2 URL validation test rows
+      {
+        input: { title: "Missing Scheme", url: "example.com", subject: "Maths" },
+        expected: "Enter a valid URL"
+      },
+      {
+        input: { title: "FTP Link", url: "ftp://files.example.com", subject: "Science" },
+        expected: "Only http or https links are allowed"
+      }
+    ];
+
+    const tableRows = testCases.map((tc) => {
+      const actual = validateForm(tc.input);
+      return {
+        input: JSON.stringify(tc.input),
+        expected: tc.expected,
+        actual: actual,
+        result: actual === tc.expected ? "PASS" : "FAIL"
+      };
+    });
+
+    console.table(tableRows);
+  </script>
+</body>
+</html>
