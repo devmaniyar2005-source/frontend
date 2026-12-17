@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cricket Scorecard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 32px 16px;
+      display: flex;
+      justify-content: center;
+    }
+    .container {
+      background: #ffffff;
+      width: 100%;
+      max-width: 680px;
+      padding: 24px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+    h2 {
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 16px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    th {
+      background-color: #f8fafc;
+      color: #334155;
+    }
+    #summary {
+      padding: 12px;
+      border-radius: 8px;
+      background-color: #eef4ff;
+      color: #1e3a8a;
+      font-weight: bold;
+      margin-bottom: 18px;
+    }
+    .search-box {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    input[type="text"] {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+    button {
+      padding: 10px 16px;
+      border: none;
+      border-radius: 6px;
+      background-color: #2563eb;
+      color: #ffffff;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    .badges {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .badge {
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 0.92rem;
+      font-weight: bold;
+      background-color: #f1f5f9;
+      color: #1e293b;
+    }
+    .badge.ok {
+      background-color: #dcfce7;
+      color: #166534;
+    }
+    .badge.warn {
+      background-color: #fee2e2;
+      color: #991b1b;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Rajkot Royals — Cricket Scorecard</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Batter</th>
+          <th>Runs</th>
+          <th>Balls</th>
+          <th>Strike Rate</th>
+        </tr>
+      </thead>
+      <tbody id="scorecardBody"></tbody>
+    </table>
+
+    <p id="summary"></p>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search batter name (e.g. Aarav Patel)" />
+      <button type="button" id="searchBtn">Find Batter</button>
+    </div>
+
+    <div class="badges">
+      <div id="findBadge" class="badge">Search Result: Enter a batter name above</div>
+      <div id="centuryBadge" class="badge"></div>
+      <div id="allFacedBadge" class="badge"></div>
+    </div>
+  </div>
+
+  <script src="scorecard.js"></script>
+</body>
+</html>

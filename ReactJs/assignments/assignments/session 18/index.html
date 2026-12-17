@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bus Pass Calculator</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 32px 16px;
+      display: flex;
+      justify-content: center;
+    }
+    .container {
+      background: #ffffff;
+      width: 100%;
+      max-width: 460px;
+      padding: 24px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+    h2 {
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+    .rates-info {
+      font-size: 0.9rem;
+      color: #475569;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 10px 12px;
+      margin-bottom: 16px;
+    }
+    .field {
+      margin-bottom: 14px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: #1e293b;
+      font-size: 0.92rem;
+    }
+    input[type="number"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+    .checkbox-field {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .checkbox-field label {
+      margin: 0;
+      font-weight: normal;
+      cursor: pointer;
+    }
+    button {
+      width: 100%;
+      padding: 11px;
+      border: none;
+      border-radius: 6px;
+      background-color: #2563eb;
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #1d4ed8;
+    }
+    #result {
+      margin-top: 18px;
+      padding: 12px;
+      border-radius: 6px;
+      background-color: #eef4ff;
+      color: #1e3a8a;
+      font-weight: bold;
+      text-align: center;
+      min-height: 22px;
+    }
+    #result.error {
+      background-color: #fee2e2;
+      color: #991b1b;
+    }
+    #result.success {
+      background-color: #dcfce7;
+      color: #166534;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Monthly Bus Pass Calculator</h2>
+
+    <div class="rates-info">
+      Zone 1: ₹400/mo | Zone 2: ₹550/mo | Zone 3: ₹700/mo
+    </div>
+
+    <form id="passForm" novalidate>
+      <div class="field">
+        <label for="zoneInput">Zone (1, 2, or 3)</label>
+        <input type="number" id="zoneInput" value="2" placeholder="Enter zone 1, 2, or 3" />
+      </div>
+
+      <div class="field">
+        <label for="daysInput">Travel Days per Month</label>
+        <input type="number" id="daysInput" value="20" placeholder="Enter number of travel days" />
+      </div>
+
+      <div class="checkbox-field">
+        <input type="checkbox" id="studentCheckbox" />
+        <label for="studentCheckbox">Student discount (25% off)</label>
+      </div>
+
+      <button type="submit" id="calculateBtn">Calculate</button>
+    </form>
+
+    <p id="result">Enter details and click Calculate.</p>
+  </div>
+
+  <script src="pass.js"></script>
+  <script src="trace_demo.js"></script>
+</body>
+</html>
