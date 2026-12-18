@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rangtali Garba — Pass Desk</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-top">
+      <div>
+        <h1>Rangtali Garba</h1>
+        <p class="subtitle">Sola, Ahmedabad · Gate Pass Desk</p>
+      </div>
+      <button id="reset-day-btn" class="btn btn-outline" type="button">Reset day</button>
+    </div>
+
+    <nav class="container nav-menu" id="nav-menu" aria-label="Main sections">
+      <button type="button" class="nav-btn active" data-section="passes">1 Passes</button>
+      <button type="button" class="nav-btn" data-section="new-sale">2 New sale</button>
+      <button type="button" class="nav-btn" data-section="sales">3 Sales</button>
+      <button type="button" class="nav-btn" data-section="report">4 Report</button>
+      <button type="button" class="nav-btn" data-section="schedule">5 Schedule</button>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <p id="storage-warning" class="msg msg-error" role="alert" hidden></p>
+
+    <!-- 1. PASSES -->
+    <section id="section-passes" class="panel" aria-labelledby="heading-passes">
+      <h2 id="heading-passes">Tonight's Passes</h2>
+      <div id="passes-grid" class="cards-grid"></div>
+    </section>
+
+    <!-- 2. NEW SALE -->
+    <section id="section-new-sale" class="panel" aria-labelledby="heading-new-sale" hidden>
+      <h2 id="heading-new-sale">New Sale</h2>
+      <div class="card">
+        <form id="sale-form" novalidate>
+          <div class="form-group">
+            <label for="buyer-name">Name</label>
+            <input
+              id="buyer-name"
+              name="name"
+              type="text"
+              placeholder="2–40 characters"
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="buyer-phone">Phone (10 digits)</label>
+            <input
+              id="buyer-phone"
+              name="phone"
+              type="tel"
+              inputmode="numeric"
+              placeholder="e.g. 9876543210"
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pass-category">Category</label>
+              <select id="pass-category" name="category">
+                <option value="">-- Choose category --</option>
+                <option value="single">Single (Rs. 400)</option>
+                <option value="couple">Couple (Rs. 700)</option>
+                <option value="kids">Kids (Rs. 150)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="pass-count">Number of passes</label>
+              <input
+                id="pass-count"
+                name="passes"
+                type="number"
+                min="1"
+                step="1"
+                placeholder="1 to 6"
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input id="parking-check" name="parking" type="checkbox" />
+              <span>Parking (+ Rs. 100, added after discount)</span>
+            </label>
+          </div>
+
+          <p id="sale-error" class="msg msg-error" role="alert" hidden></p>
+
+          <button type="submit" class="btn btn-primary btn-full">Issue Pass</button>
+        </form>
+
+        <div id="sale-receipt" class="receipt" aria-live="polite" hidden></div>
+      </div>
+    </section>
+
+    <!-- 3. SALES -->
+    <section id="section-sales" class="panel" aria-labelledby="heading-sales" hidden>
+      <div class="panel-header">
+        <h2 id="heading-sales">Sales</h2>
+        <div class="search-wrap">
+          <label for="sales-search" class="sr-only">Search by name or phone</label>
+          <input
+            id="sales-search"
+            type="search"
+            placeholder="Search by name or phone..."
+            autocomplete="off"
+          />
+        </div>
+      </div>
+
+      <p id="cancel-message" class="msg msg-info" role="status" hidden></p>
+
+      <div class="card table-card">
+        <div class="table-wrap">
+          <table id="sales-table" class="data-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Category</th>
+                <th>Passes</th>
+                <th>Parking</th>
+                <th>Payable</th>
+                <th>Status</th>
+                <th>Action / Refund</th>
+              </tr>
+            </thead>
+            <tbody id="sales-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. REPORT -->
+    <section id="section-report" class="panel" aria-labelledby="heading-report" hidden>
+      <h2 id="heading-report">Tonight's Report</h2>
+      <div class="card table-card">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Sold / Places</th>
+                <th>% Filled</th>
+                <th>Collection</th>
+              </tr>
+            </thead>
+            <tbody id="report-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="report-totals" class="totals-grid"></div>
+    </section>
+
+    <!-- 5. SCHEDULE -->
+    <section id="section-schedule" class="panel" aria-labelledby="heading-schedule" hidden>
+      <h2 id="heading-schedule">Tonight's Schedule</h2>
+      <div id="schedule-container" class="card"></div>
+    </section>
+  </main>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

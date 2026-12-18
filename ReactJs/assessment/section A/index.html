@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rangtali Garba — Pass Desk</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1>Rangtali Garba</h1>
+        <p class="subtitle">Sola, Ahmedabad · Gate Pass Desk</p>
+      </div>
+      <button id="reset-btn" class="btn btn-outline" type="button">Reset Day</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Live Availability & Night Summary -->
+    <section class="section" aria-label="Night summary">
+      <h2>Tonight's Numbers</h2>
+      <div id="capacity-grid" class="grid-3"></div>
+      <div id="totals-grid" class="grid-4 totals-row"></div>
+    </section>
+
+    <!-- Main Desk: Sell Pass + Schedule -->
+    <div class="desk-layout">
+      <!-- Sell Pass Form -->
+      <section class="card" aria-label="Sell passes">
+        <h2>Sell Pass</h2>
+        <form id="sale-form" novalidate>
+          <div class="form-group">
+            <label for="buyer-name">Visitor Name</label>
+            <input
+              id="buyer-name"
+              name="buyerName"
+              type="text"
+              placeholder="e.g. Aarav Shah"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="buyer-phone">Mobile Number (10 digits)</label>
+            <input
+              id="buyer-phone"
+              name="phone"
+              type="tel"
+              inputmode="numeric"
+              placeholder="e.g. 9876543210"
+              maxlength="10"
+              required
+            />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pass-type">Pass Type</label>
+              <select id="pass-type" name="type">
+                <option value="single">Single — Rs. 400</option>
+                <option value="couple">Couple (for 2) — Rs. 700</option>
+                <option value="kids">Kids (under 12) — Rs. 150</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="pass-qty">Quantity (max 6)</label>
+              <input
+                id="pass-qty"
+                name="qty"
+                type="number"
+                min="1"
+                max="6"
+                value="1"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input id="car-parking" name="parking" type="checkbox" />
+              <span>Add Car Parking (+ Rs. 100, applied after discount)</span>
+            </label>
+          </div>
+
+          <!-- Live Bill Preview -->
+          <div id="bill-preview" class="bill-box" aria-live="polite"></div>
+
+          <!-- Feedback Messages -->
+          <p id="form-error" class="msg msg-error" role="alert" hidden></p>
+          <p id="form-success" class="msg msg-success" role="status" hidden></p>
+
+          <button class="btn btn-primary btn-full" type="submit">Issue Pass</button>
+        </form>
+      </section>
+
+      <!-- Event Schedule -->
+      <section class="card" aria-label="Tonight's schedule">
+        <h2>Tonight's Schedule</h2>
+        <div id="schedule-list" class="schedule-list">
+          <p class="muted">Loading schedule...</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- Sales Log & Cancellations -->
+    <section class="card section" aria-label="Pass sales log">
+      <div class="section-header">
+        <h2>Sales Register</h2>
+        <div class="filter-group" id="status-filters">
+          <button type="button" class="chip active" data-filter="all">All</button>
+          <button type="button" class="chip" data-filter="active">Active</button>
+          <button type="button" class="chip" data-filter="cancelled">Cancelled</button>
+        </div>
+      </div>
+
+      <p id="cancel-notice" class="msg msg-info" role="status" hidden></p>
+
+      <div class="table-wrap">
+        <table class="sales-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Visitor</th>
+              <th>Pass</th>
+              <th>Qty</th>
+              <th>Parking</th>
+              <th>Discount</th>
+              <th>Total</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="sales-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Rangtali Garba · Sola, Ahmedabad · Local Browser Storage Enabled</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

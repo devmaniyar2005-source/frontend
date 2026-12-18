@@ -1,0 +1,36 @@
+{
+  "venue": "Rangtali Garba Ground, Sola, Ahmedabad",
+  "night": "Navratri Night Schedule",
+  "events": [
+    {
+      "time": "7:00 PM",
+      "title": "Gates & Pass Desk Open",
+      "detail": "Entry verification and Kids enclosure check-in begin."
+    },
+    {
+      "time": "7:45 PM",
+      "title": "Mataji Aarti",
+      "detail": "Traditional opening aarti at the central mandap."
+    },
+    {
+      "time": "8:15 PM",
+      "title": "Be Taali & Tran Taali Garba",
+      "detail": "Live orchestra round with traditional folk singers."
+    },
+    {
+      "time": "9:45 PM",
+      "title": "Kids Garba Spotlight",
+      "detail": "Special round inside the supervised Kids enclosure."
+    },
+    {
+      "time": "10:15 PM",
+      "title": "Dodhiya & Fast Raas",
+      "detail": "High-tempo dandiya and couple rounds."
+    },
+    {
+      "time": "11:45 PM",
+      "title": "Prize Distribution & Closing",
+      "detail": "Best Dressed and Best Khelaiya awards before midnight close."
+    }
+  ]
+}
