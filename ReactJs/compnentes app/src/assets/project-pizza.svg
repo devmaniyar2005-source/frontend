@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" fill="none">
+  <rect width="720" height="540" fill="#CED9C0"/>
+  <circle cx="633" cy="85" r="120" fill="#DFE9D3"/>
+  <rect x="62" y="46" width="596" height="448" rx="22" fill="#F7F7F2"/>
+  <rect x="62" y="46" width="596" height="58" rx="22" fill="#1D2925"/>
+  <path d="M62 82h596v22H62V82Z" fill="#1D2925"/>
+  <circle cx="91" cy="75" r="6" fill="#D3FB6C"/>
+  <rect x="110" y="69" width="116" height="12" rx="6" fill="#F7F7F2"/>
+  <rect x="512" y="66" width="107" height="20" rx="10" fill="#35453D"/>
+  <rect x="95" y="135" width="330" height="16" rx="8" fill="#34443D"/>
+  <rect x="95" y="165" width="240" height="9" rx="4.5" fill="#B9C2B8"/>
+  <rect x="95" y="183" width="200" height="9" rx="4.5" fill="#D2D8D0"/>
+  <circle cx="207" cy="319" r="112" fill="#D69B60"/>
+  <circle cx="207" cy="319" r="96" fill="#F4D48B"/>
+  <circle cx="207" cy="319" r="79" fill="#D86D42"/>
+  <path d="m173 264 12 7-4 14-14 2-8-12 14-11ZM235 280l13 3 3 14-11 9-13-7-1-13 9-6ZM195 330l13-7 12 9-2 14-14 5-10-9 1-12ZM247 350l12 5-1 14-13 6-10-10 4-12 8-3ZM159 342l14-5 9 11-4 14-15 2-7-12 3-10Z" fill="#F4E6BE"/>
+  <circle cx="181" cy="299" r="6" fill="#74905E"/>
+  <circle cx="229" cy="329" r="6" fill="#74905E"/>
+  <circle cx="211" cy="371" r="6" fill="#74905E"/>
+  <rect x="382" y="222" width="222" height="196" rx="14" fill="#E8EDE5"/>
+  <rect x="402" y="245" width="130" height="12" rx="6" fill="#34443D"/>
+  <rect x="402" y="274" width="177" height="1" fill="#CCD4CA"/>
+  <rect x="402" y="293" width="103" height="9" rx="4.5" fill="#7A837D"/>
+  <rect x="550" y="287" width="31" height="20" rx="6" fill="#D3FB6C"/>
+  <rect x="402" y="325" width="117" height="9" rx="4.5" fill="#7A837D"/>
+  <rect x="550" y="319" width="31" height="20" rx="6" fill="#D3FB6C"/>
+  <path d="M402 359h177" stroke="#CCD4CA" stroke-width="2"/>
+  <rect x="402" y="378" width="177" height="24" rx="8" fill="#1D2925"/>
+  <rect x="95" y="441" width="139" height="10" rx="5" fill="#AAB4AD"/>
+  <rect x="511" y="443" width="93" height="10" rx="5" fill="#AAB4AD"/>
+</svg>
